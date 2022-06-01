@@ -1,0 +1,3 @@
+Welcome to the Degrees Of Literature wiki! Things will be added and removed as we go, and the mod is far, FAR from complete, but we have a general idea of what's to come, and where we want this project to go. Thanks to Team Salvato for allowing mods like this, to ItsLumin/Dio for proofreading and playtesting, and to the many talented artists, musicians and programmers who share their work for use free of charge, all listed in the CREDITS.html folder.
+
+**Roadmap soon**
